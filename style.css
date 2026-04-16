@@ -1,0 +1,49 @@
+body{
+      margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url(kashmir.jpg) ;
+background-repeat: no-repeat;
+background-attachment: fixed;
+ padding: 150px;
+   background-size: cover;  
+    background-position: center; 
+    background-blend-mode: hard-light;
+
+}
+
+.container{
+    
+  min-height: 100vh;
+  padding: 50px;
+    display: flex;
+  justify-content: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  background-color: rgba(63, 115, 116, 0.322);
+  height: auto;
+  font-weight: 200px;
+}
+h1 {
+  text-align: center;
+  color: rgb(109, 4, 4);
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  text-decoration: dotted seagreen;
+
+
+
+}
+.text :hover{
+  box-shadow: 0 20px 40px rgba(29, 102, 199, 0.8);
+    border-radius: 10px;
+      border: 2px solid rgb(4, 28, 92);
+        padding: 10px;  
+        border-style: dotted rgb(35, 35, 90);
+}
+.p {
+    border-radius: 10px;
+background: linear-gradient(rgb(25, 25, 107));
+text-transform: capitalize;
+  border: 2px solid rgb(4, 28, 92);
+}
+
